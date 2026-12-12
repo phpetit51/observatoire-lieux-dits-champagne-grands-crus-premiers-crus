@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Merci de citer ce jeu de données ainsi."
+title: "Les lieux-dits viticoles des communes grand cru et premier cru de Champagne"
+version: "2.4"
+date-released: 2026-12-11
+license: CC-BY-4.0
+doi: 10.5281/zenodo.25105086
+url: "https://vitaceae.fr/observatoire/droit-rural-du-foncier-viticole/lieux-dits-champagne-grands-crus-premiers-crus/"
+authors:
+  - family-names: Petit
+    given-names: Philippe
+    orcid: "https://orcid.org/0009-0000-9388-6370"
+    affiliation: "Observatoire VITACEAE"
